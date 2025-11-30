@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h1>Add Announcement</h1>
+
+<form method="POST">
+    {% csrf_token %}
+    <p>Title: <input type="text" name="title" required></p>
+    <p>Message: <textarea name="message" required></textarea></p>
+    <button type="submit">Save</button>
+</form>
+
+<a href="{% url 'announcement_list' %}">Back</a>
+
+{% endblock %}

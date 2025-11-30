@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h1>Courses</h1>
+<a href="{% url 'course_create' %}">Add Course</a>
+
+<ul>
+    {% for c in items %}
+        <li><a href="{% url 'course_detail' c.id %}">{{ c.title }}</a></li>
+    {% endfor %}
+</ul>
+
+{% endblock %}

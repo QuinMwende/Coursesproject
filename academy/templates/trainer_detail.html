@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2>{{ item.name }}</h2>
+<p>{{ item.bio }}</p>
+<p><strong>Experience:</strong> {{ item.experience_years }} years</p>
+
+<a href="{% url 'trainer_list' %}">Back</a>
+
+{% endblock %}

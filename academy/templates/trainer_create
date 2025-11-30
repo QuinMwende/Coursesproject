@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h1>Add Trainer</h1>
+
+<form method="POST">
+    {% csrf_token %}
+    <p>Name: <input type="text" name="name" required></p>
+    <p>Bio: <textarea name="bio" required></textarea></p>
+    <p>Experience (years): <input type="number" name="experience_years" required></p>
+    <button type="submit">Save</button>
+</form>
+
+<a href="{% url 'trainer_list' %}">Back</a>
+
+{% endblock %}
